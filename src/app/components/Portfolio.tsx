@@ -75,7 +75,7 @@ export default function Portfolio() {
 
   return (
     <section id="portofolio" ref={sectionRef} className="py-20 lg:py-28 bg-muted/40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
         {/* Header */}
         <div className="mb-16 space-y-4 fade-up opacity-100">
           <div className="flex items-center gap-4">

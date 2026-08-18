@@ -17,10 +17,10 @@ export default function HeroSection() {
       {/* Decorative gold accent lines */}
       <div className="absolute top-0 right-0 w-px h-full bg-gradient-to-b from-transparent via-accent/30 to-transparent hidden lg:block" />
       <div className="absolute top-1/3 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent/10 to-transparent hidden lg:block" />
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 pb-16 pt-12">
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 lg:px-16 pb-16 pt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 md:gap-8 lg:gap-12 items-center lg:items-end">
           {/* Left: Typography */}
-          <div className="lg:col-span-7 space-y-8">
+          <div className="md:col-span-1 lg:col-span-7 w-full space-y-8">
             {/* Eyebrow */}
             <div className="flex items-center gap-4">
               <div className="gold-line" />
@@ -76,7 +76,7 @@ export default function HeroSection() {
           </div>
 
           {/* Right: Photo Composition */}
-          <div className="lg:col-span-5 relative hidden lg:block">
+          <div className="md:col-span-1 lg:col-span-5 relative w-full max-w-md md:max-w-xl mx-auto lg:max-w-none">
             {/* Main photo */}
             <div className="relative z-10 rounded-3xl overflow-hidden border-4 border-primary-foreground/10 shadow-[0_40px_80px_rgba(0,0,0,0.4)]">
               <AppImage
@@ -85,7 +85,7 @@ export default function HeroSection() {
                 width={600}
                 height={700}
                 priority
-                className="w-full h-[520px] object-cover" />
+                 className="w-full h-64 md:h-[520px] object-cover" />
               
               {/* Scrim for overlay text */}
               <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent" />
@@ -115,8 +115,8 @@ export default function HeroSection() {
             </div>
 
             {/* Decorative ring */}
-            <div className="absolute -bottom-12 -right-12 w-64 h-64 border-2 border-accent/15 rounded-full z-0" />
-            <div className="absolute -bottom-8 -right-8 w-48 h-48 border border-accent/10 rounded-full z-0" />
+            <div className="absolute -bottom-12 -right-12 w-64 h-64 border-2 border-accent/15 rounded-full z-0 hidden md:block" />
+            <div className="absolute -bottom-8 -right-8 w-48 h-48 border border-accent/10 rounded-full z-0 hidden md:block" />
           </div>
         </div>
 

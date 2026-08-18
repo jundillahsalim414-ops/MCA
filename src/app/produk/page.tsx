@@ -138,7 +138,7 @@ export default function ProdukPage() {
             <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-accent blur-3xl" />
             <div className="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-accent blur-3xl" />
           </div>
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+          <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <div className="flex items-center gap-4 mb-6">
               <div className="gold-line" />
               <p className="text-[11px] font-800 uppercase tracking-[0.45em] text-accent">
@@ -166,7 +166,7 @@ export default function ProdukPage() {
 
         {/* Product Grid */}
         <section className="py-20 lg:py-28 bg-background" ref={sectionRef}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+          <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
               {products.map((product, index) =>
               <div

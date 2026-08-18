@@ -75,10 +75,10 @@ export default function ProfileStats() {
 
   return (
     <section ref={sectionRef} className="py-20 lg:py-28 bg-background">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 md:gap-12 lg:gap-20 items-start">
           {/* Left: About */}
-          <div className="lg:col-span-6 space-y-8 fade-up opacity-100">
+          <div className="md:col-span-1 lg:col-span-6 space-y-8 fade-up opacity-100">
             <div className="space-y-4">
               <div className="flex items-center gap-4">
                 <div className="gold-line" />
@@ -122,7 +122,7 @@ export default function ProfileStats() {
           </div>
 
           {/* Right: Stats */}
-          <div className="lg:col-span-6 fade-up opacity-100">
+          <div className="md:col-span-1 lg:col-span-6 fade-up opacity-100">
             <div className="bg-card rounded-3xl border border-border shadow-sm overflow-hidden">
               <div className="grid grid-cols-1 divide-y divide-border md:grid-cols-3 md:divide-y-0 md:divide-x gap-0">
                 {stats.map((stat) => (
