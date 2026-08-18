@@ -108,7 +108,7 @@ export default function KontakSection() {
             <div className="rounded-3xl overflow-hidden border border-border shadow-sm h-full min-h-[400px] lg:min-h-[520px] bg-muted relative">
               {/* Google Maps iframe */}
               <iframe
-                title="Lokasi MCA Bandung"
+                title="Lokasi GRAVIRA & MCA Bandung"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.648!2d107.6363!3d-6.9008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e9adf177bf8d%3A0x437398556f9c4b93!2sPadasuka%2C%20Kec.%20Cibeunying%20Kidul%2C%20Kota%20Bandung%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1692000000000!5m2!1sid!2sid"
                 width="100%"
                 height="100%"
@@ -123,14 +123,14 @@ export default function KontakSection() {
               <div className="absolute bottom-5 left-5 right-5 bg-card/95 backdrop-blur-sm rounded-xl border border-border p-4 flex items-center justify-between gap-4 shadow-lg">
                 <div>
                   <p className="text-xs font-800 text-slate-900 uppercase tracking-[0.1em]">
-                    PT Mitra Cahaya Abadi
+                    GRAVIRA & PT Mitra Cahaya Abadi
                   </p>
                   <p className="text-[11px] font-500 text-slate-600 mt-0.5">
                     Cibeunying Kidul, Bandung
                   </p>
                 </div>
                 <a
-                  href="https://maps.google.com/?q=Padasuka,Cibeunying+Kidul,Bandung"
+                  href="https://maps.app.goo.gl/FJtHzYS1ghaert5Y8"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-shrink-0 bg-accent text-accent-foreground px-5 py-2.5 rounded-full text-[10px] font-800 uppercase tracking-[0.2em] hover:bg-accent/90 transition-all"

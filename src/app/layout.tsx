@@ -17,9 +17,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: 'MCA — Manufaktur Atribut Kedinasan Terpercaya',
+  title: 'GRAVIRA & MCA — Manufaktur Atribut Kedinasan Terpercaya',
   description:
-    'PT Mitra Cahaya Abadi (MCA) adalah manufaktur terkemuka atribut kedinasan, medali, dan tanda pangkat untuk instansi pemerintah dan TNI/POLRI di seluruh Indonesia.',
+    'GRAVIRA & PT Mitra Cahaya Abadi (GRAVIRA & MCA) adalah manufaktur terkemuka atribut kedinasan, medali, dan tanda pangkat untuk instansi pemerintah dan TNI/POLRI di seluruh Indonesia.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },

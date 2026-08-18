@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -21,7 +21,7 @@ const products: Product[] = [
   id: 1,
   title: 'Tanda Pangkat & Jabatan',
   description: 'Pembuatan tanda pangkat komando dan staf dengan material logam premium yang tahan lama dan presisi tinggi. Tersedia untuk semua korps dan kesatuan.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1b146ce67-1767142172024.png",
+  image: "https://perlengkapantnipolri.wordpress.com/wp-content/uploads/2019/01/aneka_produk_tanda_pangkat_polisi_perlengkapan_tni_polri_dan_kedinasan_murah_grosir_refreshop_.jpg",
   imageAlt: 'Close-up of military rank insignia on dark uniform fabric, gold metal badge, studio lighting, dramatic shadows',
   features: ['Material logam premium', 'Presisi CNC', 'Finishing anti-karat'],
   category: 'Atribut Militer'
@@ -30,7 +30,7 @@ const products: Product[] = [
   id: 2,
   title: 'Lencana & Medali',
   description: 'Desain dan cetak lencana kewenangan serta medali penghargaan eksklusif dengan finishing emas, perak, dan perunggu untuk berbagai instansi.',
-  image: 'https://images.unsplash.com/photo-1696429207335-1f457cceda7b',
+  image: 'https://down-id.img.susercontent.com/file/id-11134201-7qul2-lixs8rhf2sx970',
   imageAlt: 'Gold and silver military medals arranged on dark velvet background, polished metal surface, dramatic studio lighting',
   features: ['Finishing emas/perak/perunggu', 'Custom desain', 'Kotak kemasan eksklusif'],
   category: 'Penghargaan'
@@ -39,7 +39,7 @@ const products: Product[] = [
   id: 3,
   title: 'Aksesoris Pakaian Dinas',
   description: 'Penyediaan kelengkapan seragam seperti sabuk, name tag, topi, dan atribut bordir dengan tingkat kerapian dan presisi maksimal.',
-  image: 'https://img.rocket.new/generatedImages/rocket_gen_img_178906a4f-1785190623576.png',
+  image: 'https://down-id.img.susercontent.com/file/id-11134207-8224y-mgi0hddpqknj9a',
   imageAlt: 'Military uniform accessories laid flat on neutral background, name tags and belt hardware, clean professional product photography',
   features: ['Bordir presisi', 'Material durable', 'Standar regulasi TNI/POLRI'],
   category: 'Seragam'
@@ -48,7 +48,7 @@ const products: Product[] = [
   id: 4,
   title: 'Topi Dinas & Baret',
   description: 'Produksi topi dinas resmi dan baret militer dengan bahan berkualitas tinggi, jahitan presisi, dan lambang instansi yang tersemat dengan sempurna.',
-  image: "https://images.unsplash.com/photo-1682623764548-4d7aa5ea2003",
+  image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUS7obqLw1RQrmvobfdg0-4lvAzDldRibman-4xQU9z_r_T09fDpOpbfk1LShs4DheRvmgPpSVrkSqItnIJ6Umnnqb3Xm9FpWec9oB9pn5FmCkQFJYf1rn1hu4w8FlB-UBzDOqLhZ_TbAn/s672/Screenshot_2020-10-06+Kenali+Perbedaan+Warna+Baret+Dalam+Satuan+TNI.png",
   imageAlt: 'Military beret and service cap displayed on dark surface with gold insignia, professional product photography',
   features: ['Bahan premium', 'Jahitan presisi', 'Lambang custom'],
   category: 'Seragam'
@@ -57,7 +57,7 @@ const products: Product[] = [
   id: 5,
   title: 'Name Tag & ID Card',
   description: 'Pembuatan name tag logam dan ID card instansi dengan engraving laser presisi tinggi, tersedia dalam berbagai ukuran dan finishing eksklusif.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_112f13df2-1780749663391.png",
+  image: "https://id-test-11.slatic.net/p/e97024ad7585a866ef63f5fd79a20cb6.jpg",
   imageAlt: 'Professional metal name tags and ID cards on dark background with laser engraving, corporate identity accessories',
   features: ['Laser engraving', 'Berbagai ukuran', 'Klip premium'],
   category: 'Identitas'
@@ -66,7 +66,7 @@ const products: Product[] = [
   id: 6,
   title: 'Sabuk & Gesper Dinas',
   description: 'Sabuk dinas dan gesper logam dengan standar militer, tersedia dalam berbagai ukuran dan spesifikasi sesuai regulasi masing-masing instansi.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_19bd208c9-1764727341867.png",
+  image: "https://www.pabrikmedaliwisuda.com/wp-content/uploads/2013/02/IMG_1022-FILEminimizer.jpg",
   imageAlt: 'Military service belt with metal buckle on dark background, polished brass hardware, professional product shot',
   features: ['Logam anti-karat', 'Standar militer', 'Custom ukuran'],
   category: 'Seragam'
@@ -75,7 +75,7 @@ const products: Product[] = [
   id: 7,
   title: 'Medali Olahraga & Event',
   description: 'Medali custom untuk kejuaraan olahraga, event korporat, dan penghargaan khusus. Tersedia dalam berbagai bentuk, ukuran, dan material pilihan.',
-  image: "https://images.unsplash.com/photo-1599842040058-0ea08714cc02",
+  image: "https://down-id.img.susercontent.com/file/id-11134207-7rbk9-ma22meigtl5q13",
   imageAlt: 'Collection of custom sports and event medals with colorful ribbons on white background, gold silver bronze finishes',
   features: ['Desain custom', 'Pita warna-warni', 'Produksi massal'],
   category: 'Penghargaan'
@@ -84,7 +84,7 @@ const products: Product[] = [
   id: 8,
   title: 'Plakat & Piala Penghargaan',
   description: 'Plakat dan piala penghargaan eksklusif untuk instansi pemerintah dan korporat, dengan material kayu premium, logam, dan kristal berkualitas tinggi.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_101eafe68-1772156345181.png",
+  image: "https://jualplakat.id/wp-content/uploads/2025/08/Banner-Plakat-Medali-Trophy-Custom-Jualplakat.id_.webp",
   imageAlt: 'Elegant award plaques and trophies displayed on dark surface, wood and metal combination, premium corporate awards',
   features: ['Material premium', 'Engraving custom', 'Kemasan eksklusif'],
   category: 'Penghargaan'
@@ -93,14 +93,14 @@ const products: Product[] = [
   id: 9,
   title: 'Bordir Lambang & Patch',
   description: 'Bordir lambang instansi, patch seragam, dan emblem korporat dengan teknik bordir komputer presisi tinggi untuk hasil yang tajam dan tahan lama.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_179ce382e-1775447044619.png",
+  image: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/9/808d2291-c248-4ae5-9e08-0c667c1249f8.jpg~tplv-aphluv4xwc-resize-jpeg:700:0.jpg",
   imageAlt: 'Detailed embroidered military patches and emblems on dark fabric background, colorful thread work, close-up detail shot',
   features: ['Bordir komputer', 'Warna tahan lama', 'Berbagai ukuran'],
   category: 'Atribut Militer'
 }];
 
 
-const WA_BASE = 'https://wa.me/62816688981?text=Halo%20Admin%20MCA%2C%20saya%20tertarik%20untuk%20berkonsultasi%20dan%20memesan%20produk%20';
+const WA_BASE = 'https://wa.me/62816688981?text=Halo%20Admin%20GRAVIRA%20%26%20MCA%2C%20saya%20tertarik%20untuk%20berkonsultasi%20dan%20memesan%20produk%20';
 
 function buildWaLink(productTitle: string): string {
   return `${WA_BASE}${encodeURIComponent(productTitle)}.%20Bisa%20minta%20informasi%20lebih%20lanjut%3F`;
@@ -108,6 +108,7 @@ function buildWaLink(productTitle: string): string {
 
 export default function ProdukPage() {
   const sectionRef = useRef<HTMLDivElement>(null);
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   useEffect(() => {
     const el = sectionRef?.current;
@@ -149,7 +150,7 @@ export default function ProdukPage() {
               <span className="gold-text">PRODUK KAMI</span>
             </h1>
             <p className="text-white/65 text-base font-400 max-w-xl leading-relaxed mb-8">
-              Temukan seluruh rangkaian produk atribut kedinasan, medali, dan perlengkapan instansi berkualitas premium dari PT Mitra Cahaya Abadi.
+               Temukan seluruh rangkaian produk atribut kedinasan, medali, dan perlengkapan instansi berkualitas premium dari GRAVIRA & PT Mitra Cahaya Abadi.
             </p>
             <Link
               href="/#layanan"
@@ -173,13 +174,16 @@ export default function ProdukPage() {
                 className="fade-up group bg-card rounded-3xl overflow-hidden border border-border card-hover flex flex-col"
                 style={{ transitionDelay: `${index * 80}ms` }}>
                 
-                  {/* Image */}
-                  <div className="relative h-52 overflow-hidden flex-shrink-0">
-                    <img
-                    src={product.image}
-                    alt={product.imageAlt}
-                    className="portfolio-card-img w-full h-full object-cover"
-                    loading="lazy" />
+                   {/* Image */}
+                   <div
+                     className="relative h-52 overflow-hidden flex-shrink-0 cursor-pointer"
+                     onClick={() => setSelectedProduct(product)}
+                   >
+                     <img
+                     src={product.image}
+                     alt={product.imageAlt}
+                     className="portfolio-card-img w-full h-full object-cover"
+                     loading="lazy" />
                   
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                     {/* Category badge */}
@@ -217,7 +221,15 @@ export default function ProdukPage() {
                     )}
                     </ul>
 
-                    {/* WhatsApp Order Button */}
+                     {/* Lihat Detail Button */}
+                     <button
+                       onClick={() => setSelectedProduct(product)}
+                       className="mt-2 w-full inline-flex items-center justify-center gap-2 border-2 border-border text-foreground px-6 py-3.5 rounded-full text-[11px] font-800 uppercase tracking-[0.2em] hover:border-accent hover:text-accent transition-all duration-200"
+                     >
+                       Lihat Detail
+                     </button>
+
+                     {/* WhatsApp Order Button */}
                     <a
                     href={buildWaLink(product.title)}
                     target="_blank"
@@ -249,7 +261,7 @@ export default function ProdukPage() {
                   </p>
                 </div>
                 <a
-                  href="https://wa.me/62816688981?text=Halo%20Admin%20MCA%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20produk%20atribut%20instansi%20kami.%20Bisa%20minta%20informasi%20lebih%20lanjut%3F"
+                   href="https://wa.me/62816688981?text=Halo%20Admin%20GRAVIRA%20%26%20MCA%2C%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20produk%20atribut%20instansi%20kami.%20Bisa%20minta%20informasi%20lebih%20lanjut%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2.5 bg-accent text-accent-foreground px-8 py-4 rounded-full text-[11px] font-800 uppercase tracking-[0.25em] hover:bg-accent/90 transition-all duration-200 shadow-lg shadow-accent/20">
@@ -266,6 +278,64 @@ export default function ProdukPage() {
       </main>
       <Footer />
       <WhatsAppButton />
+
+      {/* Product Detail Modal */}
+      {selectedProduct && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4"
+          onClick={() => setSelectedProduct(null)}
+        >
+          <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" />
+          <div
+            className="relative bg-card rounded-3xl border border-border shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close Button */}
+            <button
+              onClick={() => setSelectedProduct(null)}
+              className="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center text-foreground transition-colors"
+              aria-label="Close modal"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+
+            {/* Modal Image */}
+            <div className="bg-muted/30 flex items-center justify-center p-6">
+              <img
+                src={selectedProduct.image}
+                alt={selectedProduct.imageAlt}
+                className="max-h-[60vh] w-auto object-contain rounded-2xl"
+              />
+            </div>
+
+            {/* Modal Content */}
+            <div className="p-8 space-y-4">
+              <div className="flex items-center gap-3">
+                <span className="bg-slate-900 text-white text-[10px] font-700 uppercase tracking-[0.2em] px-3 py-1.5 rounded-full">
+                  {selectedProduct.category}
+                </span>
+              </div>
+              <h3 className="text-2xl font-800 text-slate-900 uppercase tracking-[0.06em]">
+                {selectedProduct.title}
+              </h3>
+              <p className="text-base text-slate-600 font-400 leading-relaxed">
+                {selectedProduct.description}
+              </p>
+              <ul className="space-y-2 pt-2 border-t border-border">
+                {selectedProduct.features.map((feat) => (
+                  <li key={feat} className="flex items-center gap-2.5 text-[12px] font-600 text-slate-700 uppercase tracking-wide">
+                    <div className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
+                    {feat}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      )}
     </>);
 
 }

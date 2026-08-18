@@ -8,7 +8,7 @@ const portfolioItems = [
   title: 'Pengadaan Atribut TNI',
   category: 'Tanda Pangkat',
   year: '2024',
-  image: "https://images.unsplash.com/photo-1718854409755-9d363fdfc5c0",
+  image: "https://down-id.img.susercontent.com/file/id-11134207-7r98t-loas49pofx3j2a",
   imageAlt: 'Military rank insignia set displayed on dark surface, polished gold metal, dramatic low-key lighting'
 },
 {
@@ -16,7 +16,7 @@ const portfolioItems = [
   title: 'Lencana Kewenangan POLRI',
   category: 'Lencana & Medali',
   year: '2024',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1889c9e2e-1773104211804.png",
+  image: "https://down-id.img.susercontent.com/file/id-11134201-7qul2-lixs8rhf2sx970",
   imageAlt: 'Police badge collection arranged on dark velvet, silver and gold metal finish, professional product photography, deep shadows'
 },
 {
@@ -24,7 +24,7 @@ const portfolioItems = [
   title: 'Medali Kehormatan Kemenkumham',
   category: 'Medali',
   year: '2023',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_13dece437-1778932318378.png",
+  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJvUQH70kTKDimnsVKcoUxYerCb3haJw6d4Q&s",
   imageAlt: 'Honor medals with ribbons on dark background, gold plating, government insignia, dramatic studio lighting, deep shadows'
 },
 {
@@ -32,7 +32,7 @@ const portfolioItems = [
   title: 'Atribut Custom Kementerian',
   category: 'Aksesoris',
   year: '2023',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1260495d8-1772208438281.png",
+  image: "https://down-id.img.susercontent.com/file/id-11134207-8224v-mia1w2ilcvlzda",
   imageAlt: 'Custom ministry uniform accessories on dark table, embroidered patches and metal insignia, dim atmospheric lighting'
 },
 {
@@ -40,7 +40,7 @@ const portfolioItems = [
   title: 'Tanda Pangkat PDU',
   category: 'Tanda Pangkat',
   year: '2024',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1d3789c94-1767031705957.png",
+  image: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/17/26fda1dc-384f-4d56-b08b-b2eef9e8cfa5.jpg~tplv-aphluv4xwc-resize-jpeg:700:0.jpg",
   imageAlt: 'Formal dress uniform rank insignia set, gold and silver metal, dark navy uniform fabric background, dramatic side lighting'
 },
 {
@@ -48,7 +48,7 @@ const portfolioItems = [
   title: 'Aksesoris Seragam PNS',
   category: 'Aksesoris',
   year: '2023',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1407d4aec-1772212220529.png",
+  image: "https://cf.shopee.co.id/file/id-11134207-7ra0r-mb554h92nt4433",
   imageAlt: 'Civil servant uniform accessories flat lay on dark background, name tags and belt buckles, professional product photography, dim lighting'
 }];
 

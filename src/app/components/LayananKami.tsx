@@ -9,7 +9,7 @@ const services = [
   title: 'Tanda Pangkat & Jabatan',
   description:
   'Pembuatan tanda pangkat komando dan staf dengan material logam premium yang tahan lama dan presisi tinggi.',
-  image: "https://images.unsplash.com/photo-1668794677457-1aad8318290d",
+  image: "https://perlengkapantnipolri.wordpress.com/wp-content/uploads/2019/01/aneka_produk_tanda_pangkat_polisi_perlengkapan_tni_polri_dan_kedinasan_murah_grosir_refreshop_.jpg",
   imageAlt: 'Close-up of military rank insignia on dark uniform fabric, gold metal badge, studio lighting, dramatic shadows, authoritative',
   features: ['Material logam premium', 'Presisi CNC', 'Finishing anti-karat'],
   accent: '#C8965A'
@@ -19,7 +19,7 @@ const services = [
   title: 'Lencana & Medali',
   description:
   'Desain dan cetak lencana kewenangan serta medali penghargaan eksklusif dengan finishing emas, perak, dan perunggu.',
-  image: "https://images.unsplash.com/photo-1696429207335-1f457cceda7b",
+  image: "https://down-id.img.susercontent.com/file/id-11134201-7qul2-lixs8rhf2sx970",
   imageAlt: 'Gold and silver military medals arranged on dark velvet background, polished metal surface, dramatic studio lighting',
   features: ['Finishing emas/perak/perunggu', 'Custom desain', 'Kotak kemasan eksklusif'],
   accent: '#C8965A'
@@ -29,7 +29,7 @@ const services = [
   title: 'Aksesoris Pakaian Dinas',
   description:
   'Penyediaan kelengkapan seragam seperti sabuk, name tag, topi, dan atribut bordir dengan tingkat kerapian maksimal.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_178906a4f-1785190623576.png",
+  image: "https://down-id.img.susercontent.com/file/id-11134207-8224y-mgi0hddpqknj9a",
   imageAlt: 'Military uniform accessories laid flat on neutral background, name tags and belt hardware, clean professional product photography',
   features: ['Bordir presisi', 'Material durable', 'Standar regulasi TNI/POLRI'],
   accent: '#C8965A'

@@ -94,7 +94,7 @@ export default function ProfileStats() {
             </div>
 
             <p className="text-base md:text-lg text-slate-600 font-400 leading-relaxed">
-              PT Mitra Cahaya Abadi (MCA) adalah manufaktur terkemuka yang
+               GRAVIRA & PT Mitra Cahaya Abadi (GRAVIRA & MCA) adalah manufaktur terkemuka yang
               berdedikasi dalam pembuatan atribut kedinasan, medali, dan
               perlengkapan instansi pemerintah. Dengan pengalaman bertahun-tahun,
               kami memadukan{' '}

@@ -48,8 +48,8 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             <AppLogo size={38} />
-            <span className={`font-sans font-900 text-xl tracking-tight hidden sm:block transition-colors duration-300 ${scrolled ? 'text-slate-900' : 'text-primary-foreground'}`}>
-              MCA
+            <span className={`font-sans font-900 text-base md:text-lg tracking-tight hidden sm:block transition-colors duration-300 ${scrolled ? 'text-slate-900' : 'text-primary-foreground'}`}>
+              GRAVIRA x MCA
             </span>
           </Link>
 

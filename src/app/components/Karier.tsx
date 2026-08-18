@@ -41,14 +41,14 @@ export default function Karier() {
               </div>
               <h2 className="section-title text-primary-foreground">
                 KARIER<br />
-                <span className="gold-text">DI MCA</span>
+                <span className="gold-text">DI GRAVIRA & MCA</span>
               </h2>
             </div>
 
             <p className="text-base text-white/65 font-400 leading-relaxed">
               Kami mencari individu berdedikasi yang ingin berkontribusi dalam
               industri manufaktur atribut kedinasan nasional. Bergabunglah dengan
-              tim profesional MCA.
+              tim profesional GRAVIRA & MCA.
             </p>
 
             {/* Benefits */}
@@ -84,7 +84,7 @@ export default function Karier() {
                   Lamaran Terkirim!
                 </h3>
                 <p className="text-base text-white/65 font-400 leading-relaxed">
-                  Terima kasih atas ketertarikan Anda bergabung dengan MCA. Tim HR
+                   Terima kasih atas ketertarikan Anda bergabung dengan GRAVIRA & MCA. Tim HR
                   kami akan menghubungi Anda dalam 3-5 hari kerja.
                 </p>
                 <button
@@ -179,7 +179,7 @@ export default function Karier() {
                     </label>
                     <textarea
                       rows={4}
-                      placeholder="Ceritakan motivasi Anda bergabung dengan MCA..."
+                       placeholder="Ceritakan motivasi Anda bergabung dengan GRAVIRA & MCA..."
                       className="form-input-style bg-primary/60 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:border-accent resize-none"
                     />
                   </div>
@@ -193,7 +193,7 @@ export default function Karier() {
                 </button>
 
                 <p className="text-center text-[11px] font-500 text-white/40 uppercase tracking-wide">
-                  Lamaran ini bersifat rahasia dan hanya diproses oleh tim HR MCA
+                   Lamaran ini bersifat rahasia dan hanya diproses oleh tim HR GRAVIRA & MCA
                 </p>
               </form>
             )}

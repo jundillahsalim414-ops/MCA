@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 
 const WA_NUMBER = '628166889810';
 const WA_MESSAGE = encodeURIComponent(
-  'Halo MCA, saya ingin berkonsultasi mengenai pengadaan atribut kedinasan.'
+  'Halo GRAVIRA & MCA, saya ingin berkonsultasi mengenai pengadaan atribut kedinasan.'
 );
 const WA_LINK = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`;
 
@@ -36,7 +36,7 @@ export default function WhatsAppButton() {
           href={WA_LINK}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat WhatsApp MCA"
+          aria-label="Chat WhatsApp GRAVIRA & MCA"
           className="relative w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-2xl shadow-green-500/30 hover:scale-110 transition-transform duration-200"
         >
           {/* Pulse ring */}

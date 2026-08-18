@@ -25,7 +25,7 @@ export default function HeroSection() {
             <div className="flex items-center gap-4">
               <div className="gold-line" />
               <p className="text-[11px] font-800 uppercase tracking-[0.45em] text-accent">
-                PT Mitra Cahaya Abadi · Est. 2008
+                 GRAVIRA & PT Mitra Cahaya Abadi · Est. 2008
               </p>
             </div>
 
@@ -37,10 +37,6 @@ export default function HeroSection() {
               ATRIBUT{' '}
               <span className="relative inline-block">
                 DINAS
-                <span
-                  className="absolute bottom-0 left-0 right-0 h-[3px] bg-accent"
-                  style={{ bottom: '4px' }} />
-                
               </span>
               <br />
               TERPERCAYA
@@ -84,7 +80,7 @@ export default function HeroSection() {
             {/* Main photo */}
             <div className="relative z-10 rounded-3xl overflow-hidden border-4 border-primary-foreground/10 shadow-[0_40px_80px_rgba(0,0,0,0.4)]">
               <AppImage
-                src="https://img.rocket.new/generatedImages/rocket_gen_img_1ab9c74a2-1784112739277.png"
+                 src="/assets/images/logo2.png"
                 alt="Military uniform and insignia displayed on dark background, dramatic studio lighting, deep shadows, authoritative atmosphere"
                 width={600}
                 height={700}
