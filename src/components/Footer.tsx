@@ -18,11 +18,11 @@ export default function Footer() {
 
             {/* Links */}
             <div className="flex flex-wrap justify-center gap-6 md:gap-10 text-[13px] font-600 text-white/55">
-              <a href="#profil" className="hover:text-accent transition-colors">Profil</a>
-              <a href="#layanan" className="hover:text-accent transition-colors">Layanan</a>
-              <a href="#portofolio" className="hover:text-accent transition-colors">Portofolio</a>
-              <a href="#karier" className="hover:text-accent transition-colors">Karier</a>
-              <a href="#kontak" className="hover:text-accent transition-colors">Kontak</a>
+              <a href="/#profil" className="hover:text-accent transition-colors">Profil</a>
+              <a href="/#layanan" className="hover:text-accent transition-colors">Layanan</a>
+              <a href="/#portofolio" className="hover:text-accent transition-colors">Portofolio</a>
+              <a href="/karier" className="hover:text-accent transition-colors">Karier</a>
+              <a href="/#kontak" className="hover:text-accent transition-colors">Kontak</a>
             </div>
 
             {/* Copyright */}
